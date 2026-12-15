@@ -1184,23 +1184,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 美国 | USA #12 § 52",
-      "server": "brooded-plod.sports-streams.org",
-      "server_port": 443,
-      "uuid": "6247b9f1-ca26-45fa-bdf4-00533e5c2632",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "eslfast.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "packet_encoding": "xudp"
-    },
-    {
       "type": "trojan",
       "tag": "🇺🇸US-138.197.5.103-0783 § 53",
       "server": "us.blazeppn.info",
