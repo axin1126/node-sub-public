@@ -1515,18 +1515,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "type": "hysteria2",
-      "tag": "🇺🇸_US_美国_IPV4 (7) § 63",
-      "server": "starlink-ft.251313.xyz",
-      "server_port": 443,
-      "password": "https://xship.2fa.cat",
-      "tls": {
-        "enabled": true,
-        "server_name": "xship.top",
-        "insecure": true
-      }
-    },
-    {
       "type": "shadowsocks",
       "tag": "🇺🇸US-156.146.38.163-1702 § 65",
       "server": "156.146.38.163",
