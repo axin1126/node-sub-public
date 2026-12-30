@@ -481,36 +481,6 @@
     },
     {
       "type": "vless",
-      "tag": "美国1|@ripaojiedian § 26",
-      "server": "172.233.129.172",
-      "server_port": 443,
-      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com",
-        "alpn": "http/1.1",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4",
-          "short_id": "5818adc3"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "itunes.apple.com"
-        },
-        "early_data_header_name": "Sec-WebSocket-Protocol"
-      },
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
       "tag": "🇺🇸 美国 | USA § 28",
       "server": "qqqq.3hi.ccwu.cc",
       "server_port": 443,
